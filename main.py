@@ -3,11 +3,11 @@ from pydantic import BaseModel
 from dotenv import load_dotenv
 import os
 
-# Carica variabili dal file .env
+
 load_dotenv()
 
 client = OpenAI(
-    api_key=os.getenv("")
+    api_key=os.getenv("OPENAI_API_KEY")
 )
 
 
